@@ -12,8 +12,6 @@ python3 solve.py
  
 Expected output:
 
-```
-nanoCTF{linear_feedback_is_not_randomness}
-```
+`nanoCTF{linear_feedback_is_not_randomness}`
 
 No brute force is involved. The structural flaw is linear state evolution combined with a known-plaintext prefix.

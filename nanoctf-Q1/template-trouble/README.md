@@ -20,7 +20,7 @@ The preview endpoint compiles user-controlled template source instead of treatin
 
 WARNING : RCE Run in VM only.
 
-- Runtime: Node
+- Runtime: Bun
 - Build: `cd challs/template-trouble && npm install --omit=dev`
 - Start: `cd challs/template-trouble && npm start`
 - Environment: `FLAG`

@@ -1,8 +1,10 @@
 Steps to make chall
 
 
-uv add pycryptodome
-uv run encode.py morse.wav
+`uv add pycryptodome`
+
+
+`uv run encode.py morse.wav`
 
 
 

@@ -1,0 +1,3 @@
+-keep class com.nanoctf.flagfallout.MainActivity { *; }
+-keep class com.nanoctf.flagfallout.FlagVault { *; }
+-keep class com.nanoctf.flagfallout.DecoyArchive { *; }

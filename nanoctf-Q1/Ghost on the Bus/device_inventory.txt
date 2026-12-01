@@ -1,0 +1,24 @@
+NanoCTF Facilities Network — recovered inventory
+
+Gateway:
+  Hostname: mqtt-gateway
+  IPv4:     192.168.10.10
+  Service:  MQTT over TCP
+  Port:     1883
+
+Device:
+  Hostname: sensor-hub-07
+  IPv4:     192.168.10.42
+  MAC:      02:00:00:00:10:42
+  Client ID: sensor-hub-07
+  Platform: ESP32-class environmental sensor hub
+
+Known telemetry topics:
+  building/floor2/temperature
+  building/floor2/humidity
+  building/floor2/status
+
+Maintenance topic:
+  building/floor2/maintenance/chunk
+
+Note: the maintenance topic was not part of the normal telemetry configuration.

@@ -1,0 +1,38 @@
+name: Build challenge artifact
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "generate.py"
+      - "device_inventory.txt"
+      - ".github/workflows/build-artifact.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Generate PCAP
+        run: python3 generate.py
+
+      - name: Verify capture and solve path
+        run: |
+          test -s dist/device_traffic.pcap
+          python3 solve.py dist/device_traffic.pcap | grep -Fx 'nanoCTF{ghost_on_the_bus}'
+
+      - name: Upload player files
+        uses: actions/upload-artifact@v4
+        with:
+          name: ghost-on-the-bus
+          path: |
+            dist/device_traffic.pcap
+            dist/device_inventory.txt
+          if-no-files-found: error
+          retention-days: 30

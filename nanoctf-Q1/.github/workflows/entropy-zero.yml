@@ -1,0 +1,34 @@
+name: Build Entropy Zero artifact
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "entropy-zero/**"
+      - ".github/workflows/entropy-zero.yml"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Generate challenge files
+        working-directory: entropy-zero
+        run: python generate.py
+      - name: Verify reference solver
+        working-directory: entropy-zero
+        run: |
+          cp dist/output.bin output.bin
+          cp dist/known.txt known.txt
+          python solve.py | grep -Fx 'nanoCTF{linear_feedback_is_not_randomness}'
+      - name: Upload player artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: entropy-zero
+          path: |
+            entropy-zero/dist/output.bin
+            entropy-zero/dist/known.txt
+          retention-days: 30

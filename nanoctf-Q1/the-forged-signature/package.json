@@ -1,0 +1,13 @@
+{
+  "name": "the-forged-signature",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NanoCTF SHA-256 length-extension challenge service",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,95 @@
+MAILBOX EXPORT Archive ID: MBX-17-11-E Export date: 2026-11-17 22:41:08
+UTC Source: /backup/mail/old_account/ Format: Plain-text mailbox
+extraction
+======================================================================
+
+NOTE: This archive was recovered from an unclaimed storage device. Some
+message headers may be incomplete. Message bodies are preserved as
+recovered.
+
+------------------------------------------------------------------------
+
+From: alerts@northbridge-mail.example To: elias.morgan@example.net Date:
+2024-08-03 09:14:22 UTC Subject: Storage quota warning Message-ID:
+quota-8841@northbridge-mail.example
+
+Your mailbox is approaching its storage limit.
+
+Current usage: 94% Recommended action: remove old attachments or archive
+unused mail.
+
+This is an automated notification. Do not reply.
+
+------------------------------------------------------------------------
+
+From: mara.voss@example.net To: elias.morgan@example.net Date:
+2024-08-11 18:02:51 UTC Subject: Re: Friday Message-ID:
+mara-1902@example.net
+
+I left the documents in the shared folder. The filenames are unchanged.
+Please make a local copy before the folder is cleaned up.
+
+And please stop sending attachments as screenshots.
+
+-   M
+
+------------------------------------------------------------------------
+
+From: elias.morgan@example.net To: mara.voss@example.net Date:
+2024-08-11 18:19:07 UTC Subject: Re: Friday Message-ID:
+elias-1903@example.net
+
+Noted. I’ll make a copy tonight.
+
+------------------------------------------------------------------------
+
+From: archive.notice@postbox.example To: elias.morgan@example.net Date:
+2024-09-02 03:27:44 UTC Subject: Delivery status notification
+Message-ID: dsn-5520@postbox.example
+
+Delivery has been delayed for the following recipient:
+
+    unknown-recipient@postbox.example
+
+The remote server did not respond within the allowed time.
+
+------------------------------------------------------------------------
+
+From: unknown.sender@postbox.example To: elias.morgan@example.net Date:
+2024-09-02 03:31:09 UTC Subject: Message-ID: fwd-0007@postbox.example
+X-Archive-Note: body preserved; original headers partially missing
+X-Content-Transfer-Encoding: 7bit
+
+I was told this account would be deleted, so I’m leaving this here.
+
+The attachment was stripped during forwarding. The message below is all
+that survived in the archive.
+
+If you can read it, you were meant to find it.
+
+R1VSWF9VSVtVTFhMUFRCWk9QXkNZVUxMRUVDW19EXlBBXVxAUFFFSVlRSVtZTFlLUFFCSVhVSVdQTF9PUFZFSVdXSVJQXUxASUVHW09VW1JBVVVZRlJSX1xEUVBBXVxOUFNKSV5WWkNWXUxOQUVHUQ==
+
+------------------------------------------------------------------------
+
+From: elias.morgan@example.net To: elias.morgan@example.net Date:
+2024-09-02 03:36:40 UTC Subject: (draft) Re: Message-ID:
+draft-0008@example.net X-Status: Draft
+
+Odd. This doesn’t look like an attachment checksum.
+
+The sender mentioned that the archive had been processed before it was
+sent. Maybe the body wasn’t intended to be read directly.
+
+------------------------------------------------------------------------
+
+From: system@local-backup.example To: archive-admin@local-backup.example
+Date: 2026-11-17 22:41:08 UTC Subject: Export completed Message-ID:
+export-7711@local-backup.example
+
+Mailbox export completed.
+
+Messages recovered: 7 Messages with incomplete headers: 1 Attachments
+recovered: 0 Integrity status: Partial
+
+======================================================================
+END OF MAILBOX EXPORT

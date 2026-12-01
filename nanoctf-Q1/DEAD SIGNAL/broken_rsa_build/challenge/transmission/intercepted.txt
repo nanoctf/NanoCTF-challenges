@@ -1,0 +1,25 @@
+INTERCEPTED TRANSMISSION
+========================
+
+Recipient public-key SHA256 fingerprint:
+741954863e6dd854781adaf0ea9c9ffc960e192d205874006c133c5b6d56575c
+
+RSA encryption:
+RSA-OAEP / SHA-256
+
+Symmetric encryption:
+AES-256-GCM
+
+Encrypted session key:
+key.enc
+
+Encrypted payload:
+payload.enc
+
+Payload binary layout:
+16-byte nonce | 16-byte authentication tag | ciphertext
+
+Original transmission format:
+WAV audio
+
+The original transmission was recovered intact.

@@ -1,0 +1,16 @@
+NanoCTF — The Broken RSA
+
+RSA bits: 2048
+Public exponent: 65537
+AES: AES-256-GCM
+RSA padding: OAEP-SHA256
+
+Total keys: 5
+Compromised pair: 2, 4
+Decoys: 3
+
+Original WAV size: 10582280 bytes
+Encrypted payload size: 10582312 bytes
+
+Target fingerprint:
+741954863e6dd854781adaf0ea9c9ffc960e192d205874006c133c5b6d56575c

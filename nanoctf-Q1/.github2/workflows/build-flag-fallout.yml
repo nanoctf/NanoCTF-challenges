@@ -1,0 +1,52 @@
+name: Build Flag Fallout APK
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'challs/flag-fallout/**'
+      - '.github/workflows/build-flag-fallout.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build Flag Fallout APK
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+        with:
+          accept-android-sdk-licenses: true
+          packages: 'platform-tools platforms;android-35 build-tools;35.0.0'
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+
+      - name: Build APK
+        working-directory: challs/flag-fallout
+        run: gradle --no-daemon assembleDebug
+
+      - name: Rename APK
+        run: cp challs/flag-fallout/app/build/outputs/apk/debug/app-debug.apk flag-fallout.apk
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: flag-fallout-apk
+          path: flag-fallout.apk
+          if-no-files-found: error
+          retention-days: 30

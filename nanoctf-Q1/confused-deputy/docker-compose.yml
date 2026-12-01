@@ -1,0 +1,30 @@
+services:
+  confused-deputy:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: nanoctf/confused-deputy:latest
+    container_name: nanoctf-confused-deputy
+    restart: unless-stopped
+    init: true
+    ports:
+      - "${PORT:-10000}:10000"
+    environment:
+      PORT: "10000"
+      DB_PATH: /data/challenge.sqlite
+      FLAG: ${FLAG:-}
+    volumes:
+      - challenge-data:/data
+    healthcheck:
+      test:
+        - CMD
+        - bun
+        - -e
+        - 'fetch("http://127.0.0.1:10000/health").then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))'
+      interval: 30s
+      timeout: 5s
+      start_period: 10s
+      retries: 3
+
+volumes:
+  challenge-data:

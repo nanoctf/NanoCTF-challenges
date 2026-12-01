@@ -1,0 +1,19 @@
+[project]
+name = "rsa-shared-primes"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "suprabhaat", email = "272758833+suprabhaat@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "pycryptodome>=4.6.0",
+]
+
+[project.scripts]
+rsa-shared-primes = "rsa_shared_primes:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
